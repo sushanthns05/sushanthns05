@@ -2,6 +2,8 @@
 
 I build full-stack web apps and AI tools, from LLM security and healthcare data to recruitment and hackathon platforms. Much of my work is for events and student groups at **SJB Institute of Technology, Bengaluru**.
 
+### 🌐 [See my portfolio](https://sushanthns-portfolio.web.app/)
+
 ## 🚀 Featured projects
 
 | Project | What it does | Built with |
@@ -38,6 +40,8 @@ I build full-stack web apps and AI tools, from LLM security and healthcare data 
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 
 ## 📫 Get in touch
+
+Portfolio: [sushanthns-portfolio.web.app](https://sushanthns-portfolio.web.app/)
 
 Find me here on GitHub: [@sushanthns05](https://github.com/sushanthns05)
 
