@@ -8,12 +8,12 @@ I build full-stack web apps and AI tools, from LLM security and healthcare data 
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| **[Surya JanSeva](https://github.com/sushanthns05/surya-janseva-connect)** · [Live](https://surya-janseva-connect.lovable.app) | Civic grievance platform where citizens report public issues, track them by grievance ID and vote on suggestions, with an admin portal for staff | React, TypeScript, TanStack Start, Supabase |
 | **[PromptShield AI](https://github.com/sushanthns05/PromptShield-AI)** · [Live](https://pomptshieldai.web.app) | Security gateway for LLM apps that detects prompt injection, sensitive data leaks and unauthorized tool actions, with its own benchmark suite | FastAPI, scikit-learn, React |
 | **[SafeSyn AI](https://github.com/sushanthns05/SafeSyn-fhir)** | Prototype for privacy-safe healthcare data: imports FHIR and CSV records, compares original and synthetic patient data, and exports reports | React, Chart.js, Firebase |
 | **[AWS SBG SJBIT](https://github.com/sushanthns05/awssbg-sjbit)** · [Live](https://awssbg-sjbit.web.app) | Student group website with event registration, waitlists, QR tickets and check-in | Next.js, TypeScript, Firestore, Prisma |
 | **[AI Recruitment Platform](https://github.com/sushanthns05/awsaimodel)** | Reads resumes, evaluates candidates with AI and scores them on a transparent 100-point rubric | FastAPI, React, AWS, DeepSeek |
 | **[Thermoguard](https://github.com/sushanthns05/Thermoguard)** | Dashboard that turns real server telemetry into cooling recommendations | FastAPI, pandas, JavaScript |
+| **[Surya JanSeva](https://github.com/sushanthns05/surya-janseva-connect)** · [Live](https://surya-janseva-connect.lovable.app) | Civic grievance platform where citizens report public issues, track them by grievance ID and vote on suggestions, with an admin portal for staff | React, TypeScript, TanStack Start, Supabase |
 
 ## 🛠️ Tech stack
 
